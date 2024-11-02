@@ -1,6 +1,6 @@
 版本：
 
-FormatComment_v1.0.10：https://github.com/user-attachments/files/17607521/FormatComment_v1.0.10.zip
+[FormatComment_v1.0.10](https://github.com/user-attachments/files/17607521/FormatComment_v1.0.10.zip)
 
 安装：
 
